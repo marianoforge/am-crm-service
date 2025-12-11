@@ -19,7 +19,6 @@ app = FastAPI(
     description="CRM Service API for managing customer data. Use the 'Authorize' button to authenticate.",
     version="1.0.0",
     docs_url="/docs",
-    redoc_url="/redoc",
     swagger_ui_init_oauth={
         "usePkceWithAuthorizationCodeGrant": False,
     },

@@ -171,5 +171,4 @@ echo "=========================="
 echo -e "${GREEN}✅ All tests completed!${NC}"
 echo ""
 echo "📚 API Documentation: ${BASE_URL}/docs"
-echo "📖 ReDoc: ${BASE_URL}/redoc"
 

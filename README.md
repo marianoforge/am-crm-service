@@ -237,10 +237,6 @@ Variables importantes:
 
 http://localhost:8000/docs
 
-### ReDoc (Documentación)
-
-http://localhost:8000/redoc
-
 ### Endpoints Disponibles
 
 #### Autenticación
